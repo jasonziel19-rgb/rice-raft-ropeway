@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: rice-raft-ropeway
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
